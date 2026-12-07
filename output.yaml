@@ -1,0 +1,11 @@
+MyArr:
+- 1
+- 2
+- text
+PlayerSpeed: 12
+GravityVal: 9
+SpawnPoint:
+- SPAWN_X
+- 0
+- 0
+IsPvP: 'true'
